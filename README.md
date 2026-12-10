@@ -3,7 +3,7 @@
 </p>
 
 <img width="100%" alt="PinkPantheress live at Montreux Jazz Festival 2026" src="assets/pinkpantheress-banner.jpg" />
-<p align="right"><sub>photos (<a href="https://commons.wikimedia.org/wiki/File:PinkPantheress_at_2026_Montreux_Jazz_Festival-4.jpg">banner</a>, <a href="https://commons.wikimedia.org/wiki/File:PinkPantheress_at_2026_Montreux_Jazz_Festival-5.jpg">avatar</a>): CamilaAlves.raf, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, cropped</sub></p>
+<p align="right"><sub>photo: <a href="https://commons.wikimedia.org/wiki/File:PinkPantheress_at_2026_Montreux_Jazz_Festival-4.jpg">CamilaAlves.raf</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, cropped</sub></p>
 
 # deiv
 
