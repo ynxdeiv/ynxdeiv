@@ -33,7 +33,7 @@ portuguese is my native language and my english is c1. i'm open to remote ai eng
   </td>
   <td align="center" width="33%">
     <b>day job</b><br/>
-    ai agents platform @ aiiaLabs
+    ai engineer
   </td>
   <td align="center" width="33%">
     <b>after hours</b><br/>
