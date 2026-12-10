@@ -9,7 +9,7 @@
 
 **`ai engineer — llms / agents / rag`**
 
-hi, i'm deiv, an ai engineer from salvador, brazil. at aiiaLabs i lead, end to end, a production saas platform of ai agents for companies, built with go and react. i ship it alongside a team of 26 coding agents (claude code and codex) and write about 90% of the commits.
+hi, i'm deiv, an ai engineer from salvador, brazil.
 
 what i build:
 
