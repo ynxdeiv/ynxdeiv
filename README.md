@@ -19,7 +19,7 @@ what i build:
 - **ai that companies can trust.** prompt injection mitigation, dlp, lgpd flows and tenant isolation with row-level security, checked by red team tests.
 - **voice agents.** elevenlabs and webrtc, with live handoff to a human.
 
-on the side i'm building [goodeiv](https://github.com/ynxdeiv/goodeiv), an open source llm agent runtime in go (pre-alpha). i study information systems at ufba, where i also do research on high-performance web systems.
+i study information systems at ufba, where i also do research on high-performance web systems.
 
 when i'm not shipping agents, i'm making beats in fl studio as **prodbydeiv**: trap and rap, uk garage always playing somewhere, 53 tracks on spotify as deiiv.
 
